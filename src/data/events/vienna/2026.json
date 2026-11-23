@@ -1,0 +1,199 @@
+{
+  "afterparty": "Afterparty (includes JS Pub Quiz!)",
+  "catchphrase": "HalfStack Vienna will return in 2026 at Ankersaal near the Hauptbahnhof.",
+  "code": "halfstack-vienna-2026",
+  "date": "16th of November, 2026",
+  "dateString": "2026-11-16",
+  "description": [
+    "Join up to 200 awesome JS and web people in the old Ankersaal bread factory for an amazing day of fun. A mix of Vienna and visiting presenters telling great stories, never vendor pitches, great food and drinks, and an afterparty with our infamous JS Pub Quiz and karaoke."
+  ],
+  "faqs": [
+    [
+      "Where should I stay?",
+      "If you're not from Vienna, note that HalfStack Vienna is near the HbF (main train station). Vienna has many hotels and Airbnb options that are well connected via u-bahn, trains, and buses."
+    ]
+  ],
+  "geolocation": [48.171534, 16.390938],
+  "location": "Ankersaal, Absberggasse 27, 1100 Vienna",
+  "schedule": "Plan to arrive between 09:00 and 09:30 on the day of the event & stay late for an amazing day of JavaScript goodness!",
+  "sessions": [
+    {
+      "by": "Adrián Bolonio",
+      "description": [
+        "Imagine a game where you don't need a screen to play, that's exactly The A11y Game.",
+        "The A11y Game is a screen-reader-first mystery adventure, where the screen reader support isn't an afterthought, it's the platform and the main character. You, a blind detective navigate rooms through sensory description, examine objects by 'touch' and 'smell', catch liars in the silences between words. The pixel art is a decorative overlay you can switch off without losing a single clue.",
+        "Adrián digs into what's under the hood: a decoupled engine with a data-driven episode registry. Full keyboard support, ARIA live narration, focus-managed transitions, and multilingual content.",
+        "Come for the murder mystery, stay for the semantics, the focus management, the architecture of the game, and why the screen reader deserves to be designed for, not designed around."
+      ],
+      "socials": [
+        {
+          "href": "http://adrianbolonio.com/",
+          "icon": "site"
+        },
+        {
+          "href": "https://twitter.com/bolonio",
+          "icon": "twitter"
+        },
+        {
+          "href": "https://github.com/bolonio",
+          "icon": "github"
+        },
+        {
+          "href": "https://www.linkedin.com/in/adrianbolonio/",
+          "icon": "linkedin"
+        }
+      ],
+      "title": "The A11y Game: when the screen reader is the main character"
+    },
+    {
+      "by": "Carmen Huidobro",
+      "description": [
+        "A more and more common story: You're asked to add AI to a product. Not a chatbot. Not an AI platform. Just one small feature that needed to be smarter.",
+        "In this session Carmen shares practical lessons from shipping a small LLM feature in production: how to keep the architecture simple, how to set guardrails, how to ethically communicate with your values, and how to decide when AI is actually the right tool.",
+        "This isn't the first time a big technology hype catches up to us and might creep us out at first, and this session will look at this history, too."
+      ],
+      "socials": [
+        {
+          "href": "https://bsky.app/profile/did:plc:mqckynjd44e4vcsmozwc6mrh",
+          "icon": "bluesky"
+        }
+      ],
+      "title": "The Feature that Didn't Need to be Smart"
+    },
+    {
+      "by": "Niels Leenheer",
+      "description": [
+        "Let's take CSS where it has not gone before. What would happen if you took the classic game DOOM and tried to recreate it in CSS? Every wall, floor, ceiling, barrel, imp and fireball is a <div>. Thousands of them in total, all positioned in 3D space using CSS 3D transforms that will almost bring browsers to their knees. Sprinkle on a good dose of CSS trigonometry functions, animations, filters, clipping paths, animations and transitions… and a bit of JavaScript too, and you'll get a fully playable game – even with network multiplayer support."
+      ],
+      "socials": [
+        {
+          "href": "https://twitter.com/html5test",
+          "icon": "twitter"
+        }
+      ],
+      "title": "CSS is DOOMed!"
+    },
+    {
+      "by": "Eduardo Aparicio Cardenes",
+      "description": [
+        "Once upon a time, a little iFrame dreamed of becoming a mighty platform. Like a mammoth with strange companions, it first faced the 'manual deployment' beast, then wrestled with QA until outside-in testing arrived. A monorepo brought order to chaos. And finally, like a leap off a building, it soared with performance. Let's dive into that journey, with fewer mishaps!"
+      ],
+      "socials": [
+        {
+          "href": "https://twitter.com/byeduardoac",
+          "icon": "twitter"
+        },
+        {
+          "href": "https://www.linkedin.com/in/eacardenes/",
+          "icon": "linkedin"
+        }
+      ],
+      "title": "The Little iFrame That Wanted to Become the Biggest Payment Platform"
+    },
+    {
+      "by": "Ramona Schwering",
+      "description": [
+        "For many developers, learning about security on the web can seem scary or boring. However, this is not one of those sessions - Ramona will draw her sketch notes on secure web development live on stage, together with you. ❤️",
+        "In this visual session, Ramona will use live sketch-noting to imagine your app as a masterpiece in an art gallery... or at least a handy security sketchbook. She'll draw villains like XSS and Broken Access Control, and then you'll sketch the defenses to stop them together! You'll leave with a sketch note handout drawn live on stage and practical steps for making your website both beautiful and bulletproof. Let's do this!"
+      ],
+      "socials": [
+        {
+          "href": "https://www.linkedin.com/in/ramona-schwering/",
+          "icon": "linkedin"
+        },
+        {
+          "href": "https://www.ramona.codes/",
+          "icon": "site"
+        },
+        {
+          "href": "https://twitter.com/leichteckig",
+          "icon": "twitter"
+        },
+        {
+          "href": "https://github.com/leichteckig",
+          "icon": "github"
+        }
+      ],
+      "title": "Artful Defense: Let's Sketch Web Security"
+    },
+    {
+      "by": "Ruben Marcus",
+      "description": [
+        "Ruben built CS Brasil, a browser FPS that grew into a real product experiment: 2,191 players across 27 countries, bots, telemetry, regression checks, and a game loop evolved with AI agents. This talk isn't “AI wrote my game”. It's about the harness behind it: isolated builders, critics with clean context, browser verification, and the invariants that stop plausible garbage from shipping."
+      ],
+      "socials": [
+        {
+          "href": "https://www.linkedin.com/in/rubenmarcus/",
+          "icon": "linkedin"
+        },
+        {
+          "href": "https://rubenmarcus.dev/",
+          "icon": "site"
+        }
+      ],
+      "title": "Building a Browser FPS with AI Agents"
+    },
+    {
+      "by": "Paul Campbell",
+      "description": [
+        "The mysterious secrets of CARLOS will be revealed on the day of the event."
+      ],
+      "title": "The story of CARLOS"
+    }
+  ],
+  "sponsors": {
+    "community": [
+      {
+        "href": "https://www.meetup.com/ReactVienna/",
+        "name": "React Vienna",
+        "src": "/logos/reactvienna.svg"
+      },
+      {
+        "href": "https://openjsf.org/",
+        "name": "Open JS Foundation",
+        "src": "/logos/openjsfoundation.svg"
+      },
+      {
+        "href": "https://www.it-schulungen.com/",
+        "name": "IT-Schulungen",
+        "src": "/logos/itschulungen.png"
+      },
+      {
+        "href": "https://conf.zurichjs.com/?utm_source=halfstack-vienna&utm_medium=partner&utm_campaign=zurichjs-conf-2026",
+        "name": "ZurichJS Conf",
+        "src": "/logos/zurichjsconf.svg"
+      }
+    ],
+    "featured": [
+      {
+        "href": "https://livingspec.com/",
+        "name": "Living Spec",
+        "src": "/logos/livingspec.svg"
+      },
+      {
+        "href": "https://nx.dev",
+        "name": "Nx",
+        "src": "/logos/nx.svg"
+      },
+      {
+        "href": "https://platogo.com/",
+        "name": "Platogo",
+        "src": "/logos/platogo.svg"
+      }
+    ],
+    "half": [
+      {
+        "href": "https://ti.to/",
+        "name": "Tito",
+        "src": "/logos/tito.svg"
+      },
+      {
+        "href": "https://www.mozilla.org/",
+        "name": "Mozilla",
+        "src": "/logos/mozilla.svg"
+      }
+    ]
+  },
+  "trailer": "https://www.youtube.com/embed/RfXtq8EUSms",
+  "year": 2026
+}
