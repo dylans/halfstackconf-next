@@ -18,11 +18,55 @@
   "schedule": "Friday, February 5, 2027 at Majestic Gilbert 8, 5478 S. Power Rd., Gilbert, AZ 85295. Plan to arrive between 9:00 and 9:45 a.m. Arizona time. Talks start around 10 a.m. The day includes about 8–10 sessions, audience lightning talks, lunch and dinner, followed by the JavaScript pub quiz, a retro tech movie, and karaoke.",
   "sessions": [
     {
-      "by": "HalfStack",
+      "by": "Tim Gailey",
+      "title": "Title Pending, Shenanigans Confirmed",
       "description": [
-        "Presenters for HalfStack Phoenix 2027 will be announced soon."
+        "Tim returns to the HalfStack Phoenix stage. The topic is still under wraps, but the fun is guaranteed."
+      ]
+    },
+    {
+      "by": "Malak Janus",
+      "title": "Classified Until Showtime",
+      "description": [
+        "Malak is back for another HalfStack Phoenix. What happens on stage stays secret until February 5th, and it will be worth the wait."
+      ]
+    },
+    {
+      "by": "Luis Montes",
+      "title": "Something Playful, To Be Revealed",
+      "description": [
+        "A HalfStack regular, Luis is cooking up something playful for 2027. Details will be revealed closer to the event."
       ],
-      "title": "2027 lineup coming soon"
+      "socials": [
+        {
+          "href": "https://bsky.app/profile/monteslu.com",
+          "icon": "bluesky"
+        },
+        {
+          "href": "https://twitter.com/monteslu",
+          "icon": "twitter"
+        }
+      ]
+    },
+    {
+      "by": "Lukas Ruebbelke",
+      "title": "A Surprise, Possibly Under Duress",
+      "description": [
+        "Lukas last joined us with a framework for making programming more fun. This year brings a new surprise, to be revealed on the day."
+      ],
+      "socials": [
+        {
+          "href": "https://twitter.com/simpulton",
+          "icon": "twitter"
+        }
+      ]
+    },
+    {
+      "by": "HalfStack",
+      "title": "More to be revealed",
+      "description": [
+        "These are our first four presenters for HalfStack Phoenix 2027. More will be announced between now and the event."
+      ]
     },
     {
       "by": "Lightning",
