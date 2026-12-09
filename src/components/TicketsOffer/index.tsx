@@ -2,12 +2,11 @@ import { BodyArea } from "../BodyArea";
 import { Columns } from "../Columns";
 import { Text } from "../Text";
 import styles from "./index.module.css";
-import { Tito, titoUrl } from "./Tito";
+import { Tito } from "./Tito";
 
 export interface TicketsOfferProps {
   code: string;
   description?: string[];
-  onSale: boolean;
 }
 
 const defaultDescription = [
@@ -18,7 +17,6 @@ const defaultDescription = [
 export function TicketsOffer({
   code,
   description = defaultDescription,
-  onSale,
 }: TicketsOfferProps) {
   return (
     <BodyArea>
@@ -29,12 +27,6 @@ export function TicketsOffer({
               {paragraph}
             </Text>
           ))}
-          {onSale && (
-            <Text as="p" className={styles.p}>
-              If the ticket form doesn&apos;t load,{" "}
-              <a href={titoUrl(code)}>book directly on Tito</a>.
-            </Text>
-          )}
           <Text as="p" className={styles.p}>
             We offer a generous refund and transfer policy (30 days full refund
             less any non-refundable credit card processing fees, or transfer

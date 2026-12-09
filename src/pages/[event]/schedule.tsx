@@ -8,10 +8,10 @@ import { EventSchedule } from "~/components/EventSchedule";
 import { EventTheme } from "~/components/EventTheme";
 
 import { getEventDataCurrentAndDefault, getEvents } from "../../data";
-import { isUpcoming, ReturnedParams, ReturnedProps } from "../../utils";
+import { ReturnedParams, ReturnedProps } from "../../utils";
 
 export default function Schedule({
-  event: { date, dateString, name, packet, schedule, slug, year },
+  event: { dateString, name, packet, schedule, slug },
 }: ReturnedProps<typeof getStaticProps>) {
   return (
     <EventTheme event={slug}>
@@ -22,12 +22,7 @@ export default function Schedule({
       <Banner background={`${slug}/full.png`}>
         <BannerText>Schedule</BannerText>
       </Banner>
-      <EventSchedule
-        onSale={isUpcoming({ date, year })}
-        packet={packet}
-        schedule={schedule}
-        slug={slug}
-      />
+      <EventSchedule packet={packet} schedule={schedule} slug={slug} />
       <EventFooter slug={slug} />
     </EventTheme>
   );
