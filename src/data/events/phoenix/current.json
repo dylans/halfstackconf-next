@@ -1,21 +1,21 @@
 {
   "afterparty": "Afterparty (includes Retro Tech Movie!)",
-  "catchphrase": "HalfStack Phoenix returns February 5th, 2027 at the Majestic Theater Gilbert.",
+  "catchphrase": "HalfStack Phoenix returns February 5th, 2027 at Majestic Gilbert 8.",
   "code": "halfstack-phoenix-2027",
   "date": "February 5th 2027",
   "dateString": "2027-02-05",
   "description": [
-    "160 web and JS people filling the gorgeous Majestic Theatre in Gilbert, Arizona. A mix of local and visiting presenters from around the world, no vendor pitches, amazing food and beverages, plus our legendary afterparty with the JS Pub Quiz, karaoke, and retro tech movie."
+    "160 web and JS people filling the gorgeous Majestic Gilbert 8 theater in Gilbert, Arizona. A mix of local and visiting presenters from around the world, no vendor pitches, amazing food and beverages, plus our legendary afterparty with the JS Pub Quiz, karaoke, and retro tech movie."
   ],
   "faqs": [
     [
       "Where should I stay?",
-      "If you're not from the Phoenix area, note that Phoenix is very spread out, and we picked the Majestic Theatre because it's an amazing experience, but it is not centrally located. There are 2 hotels within a 2 minute walk of the venue as well as Airbnb options."
+      "If you're not from the Phoenix area, note that Phoenix is very spread out, and we picked Majestic Gilbert 8 because it's an amazing experience, but it is not centrally located. There are 2 hotels within a 2 minute walk of the venue as well as Airbnb options."
     ]
   ],
   "geolocation": [33.317108, -111.688454],
-  "location": "Majestic Theater, Gilbert",
-  "schedule": "HalfStack starts around 10am, includes approximately 8-10 sessions, lightning talks from the audience, breaks, lunch, dinner, and the JS Pub Quiz and movie afterparty. Plan to arrive between 9:00-9:45am and stay late!",
+  "location": "Majestic Gilbert 8, Gilbert",
+  "schedule": "Friday, February 5, 2027 at Majestic Gilbert 8, 5478 S. Power Rd., Gilbert, AZ 85295. Plan to arrive between 9:00 and 9:45 a.m. Arizona time. Talks start around 10 a.m. The day includes about 8–10 sessions, audience lightning talks, lunch and dinner, followed by the JavaScript pub quiz, a retro tech movie, and karaoke.",
   "sessions": [
     {
       "by": "HalfStack",
@@ -106,5 +106,9 @@
       }
     ]
   },
+  "ticketsDescription": [
+    "Choose a full-day ticket, a six-person team pack, or an afterparty-only ticket.",
+    "Full-day tickets include conference attendance, lunch, dinner, snacks, refreshments, afterparty JavaScript pub quiz, swag, and a full day of JavaScript fun."
+  ],
   "year": 2027
 }

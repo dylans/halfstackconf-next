@@ -16,3 +16,9 @@ export function hashify(text: string) {
     .toLowerCase()
     .replaceAll(" ", "-");
 }
+
+export function isUpcoming({ date, year }: { date?: string; year: number }) {
+  return (
+    year >= new Date().getFullYear() && date !== undefined && date !== "TBD"
+  );
+}

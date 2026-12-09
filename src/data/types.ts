@@ -68,6 +68,7 @@ export interface EventDataCurrent extends EventDataBase {
   schedule: string;
   sessions?: EventSession[];
   sponsorship: EventSponsorship;
+  ticketsDescription?: string[];
   trailer?: string;
   year: number;
 }

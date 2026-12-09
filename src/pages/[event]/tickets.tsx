@@ -9,11 +9,11 @@ import { ExpectationPhotos } from "~/components/ExpectationPhotos";
 import { TicketsOffer } from "~/components/TicketsOffer";
 
 import { getEventDataCurrentAndDefault, getEvents } from "../../data";
-import { ReturnedParams, ReturnedProps } from "../../utils";
+import { isUpcoming, ReturnedParams, ReturnedProps } from "../../utils";
 import styles from "./tickets.module.css";
 
 export default function Tickets({
-  event: { code, dateString, name, slug },
+  event: { code, date, dateString, name, slug, ticketsDescription, year },
 }: ReturnedProps<typeof getStaticProps>) {
   return (
     <EventTheme event={slug}>
@@ -24,7 +24,11 @@ export default function Tickets({
       <Banner background={`${slug}/full.png`}>
         <BannerText>Tickets</BannerText>
       </Banner>
-      <TicketsOffer code={code} />
+      <TicketsOffer
+        code={code}
+        description={ticketsDescription}
+        onSale={isUpcoming({ date, year })}
+      />
       <ExpectationPhotos className={styles.expectationPhotos} />
       <EventFooter slug={slug} />
     </EventTheme>

@@ -62,7 +62,7 @@ export function EventFooter({ slug }: EventFooterProps) {
           <TextLink className={styles.textLink} href="/code-of-conduct">
             Code of Conduct
           </TextLink>
-          <TextLink className={styles.textLink} href="/faqs">
+          <TextLink className={styles.textLink} href={`/${slug}/faqs`}>
             FAQs
           </TextLink>
           <TextLink className={styles.textLink} href="/contact">

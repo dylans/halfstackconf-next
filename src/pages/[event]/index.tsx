@@ -14,11 +14,11 @@ import { SessionsList } from "~/components/SessionsList";
 import { SplitPromo } from "~/components/SplitPromo";
 import { SponsorStacksList } from "~/components/SponsorStacksList";
 import { Text } from "~/components/Text";
-import { Tito } from "~/components/TicketsOffer/Tito";
+import { Tito, titoUrl } from "~/components/TicketsOffer/Tito";
 import { VideoEmbed } from "~/components/VideoEmbed";
 
 import { getEventDataCurrentAndDefault, getEvents } from "../../data";
-import { ReturnedParams, ReturnedProps } from "../../utils";
+import { isUpcoming, ReturnedParams, ReturnedProps } from "../../utils";
 import styles from "./index.module.css";
 
 export default function Event({
@@ -62,7 +62,14 @@ export default function Event({
           <div className={styles.left}>
             {trailer && <VideoEmbed src={trailer} title={`${name} Trailer`} />}
           </div>
-          <Tito code={code} />
+          <div>
+            {isUpcoming({ date, year }) && (
+              <Text as="p">
+                <a href={titoUrl(code)}>Book tickets directly on Tito</a>
+              </Text>
+            )}
+            <Tito code={code} />
+          </div>
         </Columns>
       </div>
 

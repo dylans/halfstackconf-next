@@ -12,17 +12,13 @@ import { TextLink } from "~/components/TextLink";
 import { eventOrder } from "~/data/events";
 
 import { getEventDataCurrentAndDefault } from "../data";
-import { ReturnedProps } from "../utils";
-
-const CURRENT_YEAR = new Date().getFullYear();
+import { isUpcoming, ReturnedProps } from "../utils";
 
 export default function Index({
   events,
   sponsors,
 }: ReturnedProps<typeof getStaticProps>) {
-  const upcomingEvents = events.filter(
-    (event) => event.year >= CURRENT_YEAR && event.date !== "TBD"
-  );
+  const upcomingEvents = events.filter(isUpcoming);
 
   return (
     <>

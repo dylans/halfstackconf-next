@@ -7,12 +7,18 @@ import { Text } from "../Text";
 import styles from "./index.module.css";
 
 export interface EventScheduleProps {
+  onSale: boolean;
   packet: string | undefined;
   schedule: string;
   slug: EventSlug;
 }
 
-export function EventSchedule({ packet, schedule, slug }: EventScheduleProps) {
+export function EventSchedule({
+  onSale,
+  packet,
+  schedule,
+  slug,
+}: EventScheduleProps) {
   return (
     <BodyArea>
       <Text as="p" className={styles.p}>
@@ -28,6 +34,11 @@ export function EventSchedule({ packet, schedule, slug }: EventScheduleProps) {
         See the <Link href={`/${slug}`}>main page</Link> for the full list of
         sessions. We don&apos;t announce the exact order in advance.
       </Text>
+      {onSale && (
+        <Text as="p" className={styles.p}>
+          <Link href={`/${slug}/tickets`}>Get tickets</Link>
+        </Text>
+      )}
     </BodyArea>
   );
 }

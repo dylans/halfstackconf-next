@@ -11,13 +11,13 @@ import { Text } from "~/components/Text";
 import { getEventDataCurrentAndDefault, getEvents } from "../../data";
 import { ReturnedParams, ReturnedProps } from "../../utils";
 
-export default function Spon({
+export default function FAQs({
   event: { dateString, faqs, name, slug, year },
 }: ReturnedProps<typeof getStaticProps>) {
   return (
     <EventTheme event={slug}>
       <Head>
-        <title>{`HalfStack | ${name} Sponsorship`}</title>
+        <title>{`HalfStack | ${name} FAQs`}</title>
       </Head>
       <EventHeader dateString={dateString} slug={slug} />
       <Banner background={`${slug}/full.png`}>
