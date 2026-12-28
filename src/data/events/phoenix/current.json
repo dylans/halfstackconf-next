@@ -1,9 +1,9 @@
 {
   "afterparty": "Afterparty (includes Retro Tech Movie!)",
-  "catchphrase": "HalfStack Phoenix returns February 5th, 2027 at Majestic Gilbert 8.",
+  "catchphrase": "HalfStack Phoenix returns January 29th, 2027 at Majestic Gilbert 8.",
   "code": "halfstack-phoenix-2027",
-  "date": "February 5th 2027",
-  "dateString": "2027-02-05",
+  "date": "January 29th 2027",
+  "dateString": "2027-01-29",
   "description": [
     "160 web and JS people filling the gorgeous Majestic Gilbert 8 theater in Gilbert, Arizona. A mix of local and visiting presenters from around the world, no vendor pitches, amazing food and beverages, plus our legendary afterparty with the JS Pub Quiz, karaoke, and retro tech movie."
   ],
@@ -15,7 +15,7 @@
   ],
   "geolocation": [33.317108, -111.688454],
   "location": "Majestic Gilbert 8, Gilbert",
-  "schedule": "Friday, February 5, 2027 at Majestic Gilbert 8, 5478 S. Power Rd., Gilbert, AZ 85295. Plan to arrive between 9:00 and 9:45 a.m. Arizona time. Talks start around 10 a.m. The day includes about 8–10 sessions, audience lightning talks, lunch and dinner, followed by the JavaScript pub quiz, a retro tech movie, and karaoke.",
+  "schedule": "Friday, January 29, 2027 at Majestic Gilbert 8, 5478 S. Power Rd., Gilbert, AZ 85295. Plan to arrive between 9:00 and 9:45 a.m. Arizona time. Talks start around 10 a.m. The day includes about 8–10 sessions, audience lightning talks, lunch and dinner, followed by the JavaScript pub quiz, a retro tech movie, and karaoke.",
   "sessions": [
     {
       "by": "Tim Gailey",
